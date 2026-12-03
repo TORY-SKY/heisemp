@@ -159,22 +159,22 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onSelectService }) =
               <div>
                 <p className="text-xs text-neutral-500 mb-0.5">Email</p>
                 <a
-                  href="mailto:hello@heisempdesigns.com"
+                  href="mailto:ezevictor559@gmail.com"
                   className="hover:text-white transition-colors text-white font-medium"
                 >
-                  hello@heisempdesigns.com
+                  ezevictor559@gmail.com
                 </a>
               </div>
               <div>
                 <p className="text-xs text-neutral-500 mb-0.5">Phone / WhatsApp</p>
                 <a
-                  href="tel:+2349139963106"
+                  href="tel:+2348121766402"
                   className="hover:text-white transition-colors text-neutral-200 font-medium block"
                 >
-                  +234 913 996 3106
+                  +234 812 176 6402
                 </a>
                 <a
-                  href="https://wa.me/2349139963106"
+                  href="https://wa.me/2348121766402"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1.5 text-xs text-[#25D366] hover:underline mt-1"
