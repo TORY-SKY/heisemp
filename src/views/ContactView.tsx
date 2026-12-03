@@ -325,10 +325,10 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate }) => {
                 <div>
                   <p className="text-xs text-neutral-400">Email Inquiries</p>
                   <a
-                    href="mailto:ezevictor559@gmail.com"
+                    href="mailto:hello@heisempdesigns.com"
                     className="font-medium text-white hover:text-[#E85D34] transition-colors"
                   >
-                    ezevictor559@gmail.com
+                      hello@heisempdesigns.com
                   </a>
                 </div>
               </div>
@@ -338,10 +338,10 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate }) => {
                 <div>
                   <p className="text-xs text-neutral-400">Phone</p>
                   <a
-                    href="tel:+2348121766402"
+                    href="tel:+2349139963106"
                     className="font-medium text-white hover:text-[#E85D34] transition-colors block"
                   >
-                    +234 812 176 6402
+                    +234 913 996 3106
                   </a>
                   <a
                     href="https://wa.me/2348121766402"
